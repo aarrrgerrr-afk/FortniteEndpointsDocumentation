@@ -21,4 +21,4 @@
   - 10504_Heartbeat Satisfaction_FNBR
 
 - Obtaining:
-  - Survey Data is stored in the [FN Content API](../../Content.md)
+  - Survey Data is stored in the [FN Content API](../../../../FN-Content/README.md)

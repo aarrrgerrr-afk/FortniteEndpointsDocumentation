@@ -1,5 +1,7 @@
 ## Wex Service - Catalog: Receipts
 
+> **This endpoint is no longer available.** Battle Breakers (Wex) shut down on December 31st, 2022.
+
 URL: https://wex-public-service-live-prod.ol.epicgames.com/wex/api/receipts/v1/account/:accountId/receipts <br/>
 Method: GET <br/>
 Auth Required: Yes (`wexp:profile:{accountId}:receipts READ`)

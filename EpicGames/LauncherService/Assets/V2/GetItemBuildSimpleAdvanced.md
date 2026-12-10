@@ -45,7 +45,7 @@ Auth Required: Yes (`launcher:download:{label}:{appName} READ`)
 `manufacturer`: Device Manufacturer, e.g. `samsung` <br/>
 `memoryMiB`: Integer <br/>
 `model`: Device Model <br/>
-`platform`: See [Platforms](../../../README.md#data) <br/>
+`platform`: See [Platforms](../../README.md#data) <br/>
 `preInstallInfo`: Unknown, e.g. `ThirdPartyInstall` <br/>
 `renderingDevice`: Graphicscard Name / The name of whatever Device is used for redendering <br/>
 `renderingDriver`: Graphicscard / Renderering Device Driver Name and Version <br/>

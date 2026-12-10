@@ -1,0 +1,2 @@
+# Normalize Markdown line endings to LF
+*.md text eol=lf

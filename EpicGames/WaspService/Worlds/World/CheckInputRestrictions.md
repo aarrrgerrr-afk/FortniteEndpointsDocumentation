@@ -13,8 +13,8 @@ Auth Required: Yes (`wasp:{namespaceId}:world READ`)
 
 ## Path Parameters
 
-`namespaceId`: Check [Readme](../README.md) <br/>
-`worldId`: The World Id from the [worlds list](./AccountAccessibleWorld.md) or `NewWorld` when validating the name before creating a new world <br/>
+`namespaceId`: Check [Readme](../../README.md) <br/>
+`worldId`: The World Id from the [worlds list](../AccountAccessibleWorld.md) or `NewWorld` when validating the name before creating a new world <br/>
 `restrictionId`: `juno:ugcName` (must be url encoded), other strings may throw an error
 
 ## Parameters

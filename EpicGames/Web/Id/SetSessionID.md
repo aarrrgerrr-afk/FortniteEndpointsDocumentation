@@ -6,7 +6,7 @@ Auth Required: No
 
 ## Query Parameters
 
-`sid`: The Session ID grabbed from [AuthorizationCode](https://github.com/LeleDerGrasshalmi/FortniteEndpointsDocumentation/blob/main/EpicGames/Web/Id/Auth/AuthorizationCode.md) when not specifying a responseType
+`sid`: The Session ID grabbed from [AuthorizationCode](Auth/Redirect.md) when not specifying a responseType
 
 ---
 

@@ -6,7 +6,7 @@ Auth Required: Yes (`discovery:surface:query READ`)
 
 ## Headers
 
-`X-Epic-Access-Token`: The [current discovery access token](/EpicGames/FN-Service/Game/Creative/DiscoveryAccessToken.md)
+`X-Epic-Access-Token`: The [current discovery access token](../../../FN-Service/Game/Creative/DiscoveryAccessToken.md)
 
 <br/>
 

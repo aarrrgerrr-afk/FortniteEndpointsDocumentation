@@ -4,6 +4,8 @@ URL: https://fortnite.com/competitive/api/leaderboard/:eventId/:eventWindowId/un
 Method: GET <br/>
 Auth Required: No
 
+> **Caution:** The final `/undefined` segment is documented exactly as captured; its meaning is unverified.
+
 ## Path Parameters
 
 `eventId`: The event ID. <br/>

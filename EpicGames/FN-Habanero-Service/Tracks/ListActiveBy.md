@@ -6,7 +6,7 @@ Auth Required: Yes (`rankings:{namespace}:tracks READ`)
 
 ## Path Parameters
 
-`namespace`: `fortnite` <br/>
+`namespace`: Fixed to `fortnite` in the URL above (`/games/fortnite/`) <br/>
 `startDate`: Specify the date which tracks should be active, and only return those (ISO Date)
 
 ---

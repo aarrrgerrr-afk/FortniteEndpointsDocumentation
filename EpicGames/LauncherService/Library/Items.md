@@ -1,5 +1,7 @@
 ## Launcher Service - Library: Items (Proxy)
 
+> **This endpoint is no longer available.** This endpoint is now deprecated.
+
 URL: https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/public/library/items <br/>
 Method: GET <br/>
 Auth Required: Yes (`launcher:library:items READ`)
@@ -30,4 +32,3 @@ Auth Required: Yes (`launcher:library:items READ`)
 }
 ```
 
-> This endpoint is now deprecated

@@ -36,7 +36,7 @@ Auth Required: Yes
 `steamAccountId`: The steam account id authorizing using the state in authorization <br/>
 `accountId`: The epic account id authorizing using the state in authorization <br/>
 `loginRequestId`: Unknown for now <br/>
-`code`: The [Authorization Code](https://github.com/LeleDerGrasshalmi/FortniteEndpointsDocumentation/blob/main/EpicGames/Web/Id/Auth/AuthorizationCode.md)
+`code`: The [Authorization Code](Auth/Redirect.md)
 used for authorization <br/>
 `allowThirdParties`: Should third parties use this state? <br/>
 `parentalControls`: A JSON Object with parental controls <br/>

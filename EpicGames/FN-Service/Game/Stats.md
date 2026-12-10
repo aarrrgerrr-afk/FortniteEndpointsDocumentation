@@ -1,5 +1,7 @@
 ## FN Service - User Stats (V1)
 
+> **This endpoint is no longer available.** Has been removed ages ago.
+
 URL: https://fngw-mcp-gc-livefn.ol.epicgames.com/fortnite/api/stats/accountId/:accountId/bulk/window/:windowId <br/>
 Method: GET <br/>
 Auth Required: Yes
@@ -8,8 +10,6 @@ Auth Required: Yes
 
 `accountId`: The Target Account Id <br/>
 `windowId`: 'alltime' / 'weekly'
-
-> Has been removed ages ago.
 
 ---
 

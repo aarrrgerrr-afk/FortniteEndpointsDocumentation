@@ -6,8 +6,8 @@ Auth Required: Yes (`wasp:{namespaceId}:world UPDATE`)
 
 ## Path Parameters
 
-`namespaceId`: Check [Readme](../README.md) <br/>
-`worldId`: The World Id from the [worlds list](./AccountAccessibleWorld.md) or `NewWorld` when validating the name before creating a new world <br/>
+`namespaceId`: Check [Readme](../../README.md) <br/>
+`worldId`: The World Id from the [worlds list](../AccountAccessibleWorld.md) or `NewWorld` when validating the name before creating a new world <br/>
 `actionId`: Unknown
 
 ---

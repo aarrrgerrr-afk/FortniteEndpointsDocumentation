@@ -1,6 +1,6 @@
-## Library Service - Get Collections Items
+## Library Service - Update Collection
 
-URL: https://library-service.live.use1a.on.epicgames.com/library/api/public/collection/account/:accountId <br/>
+URL: https://library-service.live.use1a.on.epicgames.com/library/api/public/collection/:collectionId/account/:accountId <br/>
 Method: PUT <br/>
 Auth Required: Yes (`library:public:{accountId}:collection UPDATE`)
 

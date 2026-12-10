@@ -1,5 +1,7 @@
 ## Wex Service - Item Ranking
 
+> **This endpoint is no longer available.** Battle Breakers (Wex) shut down on December 31st, 2022.
+
 URL: https://wex-public-service-live-prod.ol.epicgames.com/wex/api/game/v2/item_ratings/:accountId/:templateId <br/>
 Method: GET <br/>
 Auth Required: Yes (`wexp:profile:{accountId}:commands READ`)

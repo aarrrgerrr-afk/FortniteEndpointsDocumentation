@@ -2,7 +2,7 @@
 
 URL: https://www.epicgames.com/id/api/state/:state <br/>
 Method: GET <br/>
-Auth Required: Unknown
+Auth Required: No
 
 ## Path Parameters
 

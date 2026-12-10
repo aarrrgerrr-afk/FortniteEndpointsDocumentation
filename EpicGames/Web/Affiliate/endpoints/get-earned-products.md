@@ -1,5 +1,7 @@
 ## Get Earned Products
 
+> **This endpoint appears to be removed.** It now returns 404 (verified 2026-12-10); kept for historical reference.
+
 URL: https://sac.epicgames.com/api/get-earned-products <br/>
 Method: GET <br/>
 Auth Required: Yes

@@ -4,6 +4,8 @@ URL: https://www.fortnite.com/competitive/api/leaderboard/:eventId/:eventWindowI
 Method: POST <br/>
 Auth Required: No
 
+> **Caution:** The final `/undefined` segment is documented exactly as captured; its meaning is unverified.
+
 ```json
 {
     "name": "krowemoh"

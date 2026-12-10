@@ -17,7 +17,7 @@ Auth Required: Yes (`delivery:public:downloadurls:{accountId} READ`)
 
 ## Parameters
 
-`signedTicket`: The Signed Ticket that is obtained using the [Launcher Service Ticket API](/EpicGames/LauncherService/Assets/V2/Ticket/CreateTicket.md) <br/>
+`signedTicket`: The Signed Ticket that is obtained using the [Launcher Service Ticket API](../LauncherService/Assets/V2/Ticket/CreateTicket.md) <br/>
 `chunkIds`: All Chunk Ids you want to generate Download URLs for
 
 ---

@@ -12,7 +12,7 @@ Auth Required: Yes
 
 ## Parameters
 
-`offer`: The Offer Id
+`offerId`: The Offer Id
 
 ---
 

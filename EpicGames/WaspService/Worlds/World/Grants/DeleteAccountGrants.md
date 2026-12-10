@@ -6,8 +6,8 @@ Auth Required: Yes (`wasp:{namespaceId}:grant DELETE`)
 
 ## Path Parameters
 
-`namespaceId`: Check [Readme](../../README.md) <br/>
-`worldId`: The World Id from the [worlds list](../AccountAccessibleWorld.md) <br/>
+`namespaceId`: Check [Readme](../../../README.md) <br/>
+`worldId`: The World Id from the [worlds list](../../AccountAccessibleWorld.md) <br/>
 `accountId`: The Account Id of the player you want to revoke grants from
 
 ---

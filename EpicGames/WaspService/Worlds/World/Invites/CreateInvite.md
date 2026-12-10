@@ -16,8 +16,8 @@ Auth Required: Yes (`wasp:{namespaceId}:invite CREATE`)
 
 ## Path Parameters
 
-`namespaceId`: Check [Readme](../../README.md) <br/>
-`worldId`: The World Id from the [worlds list](../AccountAccessibleWorld.md)
+`namespaceId`: Check [Readme](../../../README.md) <br/>
+`worldId`: The World Id from the [worlds list](../../AccountAccessibleWorld.md)
 
 ## Parameters
 

@@ -1,10 +1,10 @@
 ## Account Service - Guardians: Get Latest Guardian Challenge
 
+> **This endpoint is no longer available.** Has been removed as of September 15th 2026.
+
 URL: https://account-public-service-prod.ol.epicgames.com/account/api/public/guardians/challenges <br/>
 Method: GET <br/>
 Auth Required: Yes (`account:public:guardians READ`)
-
-Note: Has been removed as of September 15th 2026
 
 ---
 

@@ -13,7 +13,7 @@
     "client_request_id": "",
 
     //specific to this notification
-    "questId": "Quest:quest_s42_cosmicthunder_00_promo_q22"
+    "questId": "Quest:quest_s42_cosmicthunder_00_promo_q22",
     "loot": {
         "items": [
         {
