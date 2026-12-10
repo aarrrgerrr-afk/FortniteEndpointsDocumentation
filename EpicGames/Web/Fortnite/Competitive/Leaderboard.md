@@ -4,7 +4,7 @@ URL: https://fortnite.com/competitive/api/leaderboard/:eventId/:eventWindowId/un
 Method: GET <br/>
 Auth Required: No
 
-> **Caution:** The final `/undefined` segment is documented exactly as captured; its meaning is unverified.
+> **Caution:** The final `/undefined` segment has no documented path parameter in this file and is unverified; an unauthenticated check on 2026-12-10 was inconclusive.
 
 ## Path Parameters
 

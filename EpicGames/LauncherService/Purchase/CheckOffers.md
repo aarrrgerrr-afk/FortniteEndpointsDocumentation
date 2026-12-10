@@ -1,6 +1,6 @@
 ## Launcher Service - Purchase: Check Offers
 
-> **This endpoint is no longer available.** This endpoint is now deprecated.
+> **This endpoint is now deprecated.**
 
 URL: https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/public/purchase/offers/bulk <br/>
 Method: POST <br/>
